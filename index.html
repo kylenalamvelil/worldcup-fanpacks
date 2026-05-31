@@ -1,0 +1,1203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FanPacks | World Cup 2026 Digital Fan Graphics</title>
+  <meta name="description" content="Premium World Cup 2026 fan graphics packs. HD wallpapers, Instagram story templates, desktop wallpapers and bracket graphics for England, USA, Brazil and more.">
+  <meta name="keywords" content="World Cup 2026 fan packs, England wallpapers, USA soccer wallpapers, football graphics, digital download">
+  <meta property="og:title" content="FanPacks | World Cup 2026 Digital Fan Graphics">
+  <meta property="og:description" content="Show your team. HD wallpapers, story templates, bracket graphics. Instant download. England, USA, Brazil and more.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://fanpacks.co.uk">
+  <meta property="og:image" content="https://fanpacks.co.uk/og-image.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="FanPacks | World Cup 2026 Fan Graphics">
+  <meta name="twitter:description" content="Show your team. Instant digital download. £4.99.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Bebas+Neue&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    :root {
+      --bg: #ffffff;
+      --text: #0a0a0a;
+      --text-light: #555555;
+      --text-lighter: #888888;
+      --border: #e8e8e8;
+      --border-dark: #d0d0d0;
+      --surface: #f7f7f7;
+      --surface-2: #f0f0f0;
+
+      /* Team accents */
+      --england-red: #CF142B;
+      --england-blue: #012169;
+      --usa-blue: #002868;
+      --usa-red: #BF0A30;
+      --brazil-green: #009C3B;
+      --brazil-yellow: #FEDF00;
+      --ultimate-purple: #4f46e5;
+      --custom-orange: #ea580c;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: 'Inter', sans-serif;
+      font-size: 16px;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* NAV */
+    nav {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(255,255,255,0.95);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+      padding: 0 2rem;
+      height: 60px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .logo {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 1.7rem;
+      letter-spacing: 0.06em;
+      color: var(--text);
+      text-decoration: none;
+    }
+
+    .logo-dot {
+      color: var(--england-red);
+    }
+
+    .nav-sub {
+      font-size: 0.75rem;
+      color: var(--text-lighter);
+      letter-spacing: 0.05em;
+    }
+
+    .nav-cta {
+      background: var(--text);
+      color: #fff;
+      font-weight: 700;
+      font-size: 0.85rem;
+      padding: 0.5rem 1.25rem;
+      border-radius: 6px;
+      text-decoration: none;
+      letter-spacing: 0.02em;
+      transition: opacity 0.2s;
+    }
+
+    .nav-cta:hover { opacity: 0.8; }
+
+    /* HERO */
+    .hero {
+      padding: 6rem 2rem 4rem;
+      text-align: center;
+      border-bottom: 1px solid var(--border);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero::before {
+      content: '';
+      position: absolute;
+      top: -40%;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 800px;
+      height: 800px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(207,20,43,0.05) 0%, rgba(1,33,105,0.04) 40%, transparent 70%);
+      pointer-events: none;
+    }
+
+    .hero-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--text-lighter);
+      border: 1px solid var(--border-dark);
+      padding: 0.35rem 0.9rem;
+      border-radius: 100px;
+      margin-bottom: 1.75rem;
+    }
+
+    .eyebrow-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--england-red);
+      display: inline-block;
+      animation: pulse 2s ease-in-out infinite;
+    }
+
+    @keyframes pulse {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.5; transform: scale(0.85); }
+    }
+
+    .hero h1 {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: clamp(3.2rem, 8vw, 6.5rem);
+      letter-spacing: 0.03em;
+      line-height: 1;
+      margin-bottom: 1.25rem;
+    }
+
+    .hero h1 em {
+      color: var(--england-red);
+      font-style: normal;
+    }
+
+    .hero-sub {
+      font-size: clamp(1rem, 2.5vw, 1.25rem);
+      color: var(--text-light);
+      max-width: 480px;
+      margin: 0 auto 3rem;
+    }
+
+    /* PRODUCT MOCKUP */
+    .mockup-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 0.75rem;
+      max-width: 720px;
+      margin: 0 auto 2rem;
+    }
+
+    .mockup-card {
+      border-radius: 10px;
+      aspect-ratio: 4/3;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      gap: 0.4rem;
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      border: 1px solid rgba(0,0,0,0.1);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .mockup-card::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      opacity: 0.12;
+    }
+
+    .mc-england {
+      background: linear-gradient(135deg, var(--england-blue) 0%, var(--england-red) 100%);
+      color: white;
+    }
+
+    .mc-usa {
+      background: linear-gradient(135deg, var(--usa-blue) 0%, var(--usa-red) 100%);
+      color: white;
+    }
+
+    .mc-brazil {
+      background: linear-gradient(135deg, var(--brazil-green) 0%, var(--brazil-yellow) 100%);
+      color: #000;
+    }
+
+    .mc-story {
+      background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+      color: white;
+      aspect-ratio: 9/16;
+    }
+
+    .mc-desktop {
+      background: linear-gradient(135deg, #1c1c1c 0%, #2d2d2d 100%);
+      color: white;
+      aspect-ratio: 16/9;
+    }
+
+    .mc-bracket {
+      background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+      color: var(--text);
+      border: 2px solid var(--border);
+    }
+
+    .mockup-flag {
+      font-size: 2rem;
+    }
+
+    .mockup-label {
+      font-size: 0.65rem;
+      opacity: 0.8;
+    }
+
+    .mockup-row2 {
+      display: grid;
+      grid-template-columns: 1fr 2fr 1fr;
+      gap: 0.75rem;
+      max-width: 720px;
+      margin: 0 auto;
+    }
+
+    .hero-cta-row {
+      display: flex;
+      gap: 1rem;
+      justify-content: center;
+      margin: 2.5rem 0 1.5rem;
+      flex-wrap: wrap;
+    }
+
+    .btn-black {
+      background: var(--text);
+      color: #fff;
+      font-weight: 700;
+      font-size: 1rem;
+      padding: 0.9rem 2rem;
+      border-radius: 8px;
+      text-decoration: none;
+      transition: opacity 0.2s;
+      border: none;
+      cursor: pointer;
+      display: inline-block;
+    }
+
+    .btn-black:hover { opacity: 0.8; }
+
+    .btn-outline {
+      background: transparent;
+      color: var(--text);
+      font-weight: 600;
+      font-size: 1rem;
+      padding: 0.9rem 2rem;
+      border-radius: 8px;
+      text-decoration: none;
+      border: 1.5px solid var(--border-dark);
+      transition: all 0.2s;
+      cursor: pointer;
+      display: inline-block;
+    }
+
+    .btn-outline:hover {
+      border-color: var(--text);
+    }
+
+    /* SECTIONS */
+    section {
+      padding: 5rem 2rem;
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+
+    .section-label {
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--text-lighter);
+      margin-bottom: 0.6rem;
+    }
+
+    .section-title {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: clamp(2rem, 5vw, 3.2rem);
+      letter-spacing: 0.04em;
+      margin-bottom: 0.75rem;
+      line-height: 1.05;
+    }
+
+    .section-sub {
+      color: var(--text-light);
+      max-width: 520px;
+      font-size: 1.05rem;
+    }
+
+    /* WHAT'S INCLUDED */
+    .includes-section {
+      background: var(--surface);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .includes-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 1.5rem;
+      margin-top: 3rem;
+    }
+
+    .include-item {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 0.75rem;
+    }
+
+    .include-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 10px;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.2rem;
+    }
+
+    .include-item h4 {
+      font-size: 0.95rem;
+      font-weight: 700;
+    }
+
+    .include-item p {
+      font-size: 0.85rem;
+      color: var(--text-light);
+    }
+
+    /* PACKS GRID */
+    .packs-section {
+      border-bottom: 1px solid var(--border);
+    }
+
+    .packs-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 1.5rem;
+      margin-top: 3rem;
+    }
+
+    .pack-card {
+      border: 1.5px solid var(--border);
+      border-radius: 16px;
+      overflow: hidden;
+      transition: transform 0.2s, box-shadow 0.2s;
+      cursor: pointer;
+    }
+
+    .pack-card:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 12px 36px rgba(0,0,0,0.1);
+    }
+
+    .pack-card.featured {
+      border-width: 2px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+    }
+
+    .pack-banner {
+      height: 160px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      gap: 0.5rem;
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 1.8rem;
+      letter-spacing: 0.06em;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .pack-banner .flag {
+      font-size: 2.8rem;
+      line-height: 1;
+    }
+
+    .pack-banner::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      height: 40%;
+      background: linear-gradient(to top, rgba(0,0,0,0.25), transparent);
+    }
+
+    .pb-england {
+      background: linear-gradient(135deg, var(--england-blue) 30%, var(--england-red));
+      color: white;
+    }
+
+    .pb-usa {
+      background: linear-gradient(135deg, var(--usa-blue) 30%, var(--usa-red));
+      color: white;
+    }
+
+    .pb-brazil {
+      background: linear-gradient(135deg, var(--brazil-green) 30%, #008c35 60%, var(--brazil-yellow));
+      color: white;
+    }
+
+    .pb-ultimate {
+      background: linear-gradient(135deg, #1e1b4b 0%, #312e81 40%, var(--ultimate-purple) 100%);
+      color: white;
+    }
+
+    .pb-custom {
+      background: linear-gradient(135deg, #1c1917 0%, #292524 60%, #44403c 100%);
+      color: white;
+    }
+
+    .pack-body {
+      padding: 1.25rem 1.5rem 1.5rem;
+    }
+
+    .pack-name {
+      font-weight: 800;
+      font-size: 1.05rem;
+      margin-bottom: 0.2rem;
+    }
+
+    .pack-tagline {
+      font-size: 0.82rem;
+      color: var(--text-light);
+      margin-bottom: 1rem;
+    }
+
+    .pack-items {
+      list-style: none;
+      margin-bottom: 1.25rem;
+    }
+
+    .pack-items li {
+      font-size: 0.82rem;
+      color: var(--text-light);
+      padding: 0.2rem 0;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .pack-items li::before {
+      content: '';
+      width: 5px;
+      height: 5px;
+      border-radius: 50%;
+      background: var(--text-lighter);
+      flex-shrink: 0;
+    }
+
+    .pack-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .pack-price {
+      font-size: 1.4rem;
+      font-weight: 800;
+    }
+
+    .pack-buy {
+      background: var(--text);
+      color: #fff;
+      font-weight: 700;
+      font-size: 0.85rem;
+      padding: 0.55rem 1.1rem;
+      border-radius: 7px;
+      text-decoration: none;
+      transition: opacity 0.2s;
+      white-space: nowrap;
+    }
+
+    .pack-buy:hover { opacity: 0.7; }
+
+    .pack-card.featured .pack-buy {
+      background: var(--ultimate-purple);
+    }
+
+    .pack-badge {
+      display: inline-block;
+      font-size: 0.65rem;
+      font-weight: 800;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      background: var(--england-red);
+      color: white;
+      padding: 0.2rem 0.55rem;
+      border-radius: 100px;
+      margin-bottom: 0.75rem;
+    }
+
+    /* HOW IT WORKS */
+    .hiw-section {
+      background: var(--surface);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .hiw-steps {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 2rem;
+      margin-top: 3rem;
+      position: relative;
+    }
+
+    .hiw-step {
+      text-align: center;
+    }
+
+    .hiw-num {
+      width: 52px;
+      height: 52px;
+      border-radius: 50%;
+      border: 2px solid var(--border-dark);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 1.4rem;
+      letter-spacing: 0.05em;
+      margin: 0 auto 1rem;
+      background: var(--bg);
+    }
+
+    .hiw-step h3 {
+      font-size: 1rem;
+      font-weight: 700;
+      margin-bottom: 0.4rem;
+    }
+
+    .hiw-step p {
+      font-size: 0.9rem;
+      color: var(--text-light);
+      max-width: 220px;
+      margin: 0 auto;
+    }
+
+    /* WHY FANS LOVE IT */
+    .benefits {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 2rem;
+      margin-top: 3rem;
+    }
+
+    .benefit {
+      padding: 2rem;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      background: var(--surface);
+    }
+
+    .benefit-icon {
+      font-size: 1.8rem;
+      margin-bottom: 0.75rem;
+    }
+
+    .benefit h3 {
+      font-size: 1.05rem;
+      font-weight: 700;
+      margin-bottom: 0.4rem;
+    }
+
+    .benefit p {
+      font-size: 0.9rem;
+      color: var(--text-light);
+    }
+
+    /* TESTIMONIALS */
+    .testimonials-section {
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .testimonials-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.5rem;
+      margin-top: 3rem;
+    }
+
+    .testimonial {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.75rem;
+    }
+
+    .stars {
+      color: #f59e0b;
+      font-size: 0.9rem;
+      margin-bottom: 0.75rem;
+      letter-spacing: 0.05em;
+    }
+
+    .testimonial-text {
+      font-size: 0.95rem;
+      color: var(--text);
+      margin-bottom: 1.25rem;
+      line-height: 1.65;
+      font-style: italic;
+    }
+
+    .testimonial-author {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+
+    .author-avatar {
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.75rem;
+      font-weight: 800;
+      color: white;
+      flex-shrink: 0;
+    }
+
+    .author-name {
+      font-size: 0.88rem;
+      font-weight: 700;
+    }
+
+    .author-meta {
+      font-size: 0.78rem;
+      color: var(--text-lighter);
+    }
+
+    /* FAQ */
+    .faq-section {
+      background: var(--surface);
+      border-top: 1px solid var(--border);
+    }
+
+    .faq-list {
+      max-width: 680px;
+      margin: 3rem auto 0;
+    }
+
+    .faq-item {
+      border-bottom: 1px solid var(--border);
+    }
+
+    .faq-question {
+      width: 100%;
+      background: none;
+      border: none;
+      padding: 1.25rem 0;
+      text-align: left;
+      font-family: 'Inter', sans-serif;
+      font-size: 0.98rem;
+      font-weight: 600;
+      color: var(--text);
+      cursor: pointer;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+    }
+
+    .faq-question:hover { color: var(--england-red); }
+
+    .faq-icon {
+      font-size: 1.1rem;
+      color: var(--text-lighter);
+      flex-shrink: 0;
+      transition: transform 0.2s;
+      font-style: normal;
+    }
+
+    .faq-item.open .faq-icon {
+      transform: rotate(45deg);
+    }
+
+    .faq-answer {
+      font-size: 0.92rem;
+      color: var(--text-light);
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.3s ease, padding 0.3s;
+      line-height: 1.7;
+    }
+
+    .faq-item.open .faq-answer {
+      max-height: 200px;
+      padding-bottom: 1.25rem;
+    }
+
+    /* FOOTER */
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 2.5rem 2rem;
+      text-align: center;
+    }
+
+    .footer-logo {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 1.4rem;
+      letter-spacing: 0.06em;
+      color: var(--text);
+      margin-bottom: 0.5rem;
+    }
+
+    .footer-links {
+      display: flex;
+      justify-content: center;
+      gap: 1.5rem;
+      margin: 1rem 0;
+      flex-wrap: wrap;
+    }
+
+    .footer-links a {
+      font-size: 0.85rem;
+      color: var(--text-lighter);
+      text-decoration: none;
+      transition: color 0.2s;
+    }
+
+    .footer-links a:hover { color: var(--text); }
+
+    .footer-legal {
+      font-size: 0.78rem;
+      color: #aaa;
+    }
+
+    /* RESPONSIVE */
+    @media (max-width: 768px) {
+      nav { padding: 0 1rem; }
+      .nav-sub { display: none; }
+      section { padding: 3.5rem 1.25rem; }
+      .hero { padding: 5rem 1.25rem 3rem; }
+      .mockup-grid { grid-template-columns: repeat(2, 1fr); }
+      .mockup-row2 { grid-template-columns: 1fr 1fr; }
+      .packs-grid { grid-template-columns: 1fr; }
+    }
+
+    @media (max-width: 480px) {
+      .mockup-grid { grid-template-columns: 1fr 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a href="#" class="logo">Fan<span class="logo-dot">P</span>acks</a>
+  <span class="nav-sub">World Cup 2026 Digital Graphics</span>
+  <a href="#packs" class="nav-cta">Shop Packs</a>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div style="position: relative; z-index: 1;">
+    <div class="hero-eyebrow">
+      <span class="eyebrow-dot"></span>
+      World Cup 2026 starts June 11
+    </div>
+    <h1>World Cup 2026<br>Fan Packs.<br><em>Show Your Team.</em></h1>
+    <p class="hero-sub">HD wallpapers, Instagram story templates, desktop backgrounds and bracket graphics. Instant download. One price.</p>
+
+    <!-- CSS MOCKUP -->
+    <div class="mockup-grid">
+      <div class="mockup-card mc-england">
+        <span class="mockup-flag">&#127988;&#917607;&#917602;&#917605;&#917614;&#917607;&#917631;</span>
+        <span>England Pack</span>
+        <span class="mockup-label">10 Wallpapers</span>
+      </div>
+      <div class="mockup-card mc-usa">
+        <span class="mockup-flag">&#127482;&#127480;</span>
+        <span>USA Pack</span>
+        <span class="mockup-label">10 Wallpapers</span>
+      </div>
+      <div class="mockup-card mc-brazil">
+        <span class="mockup-flag">&#127463;&#127479;</span>
+        <span>Brazil Pack</span>
+        <span class="mockup-label">10 Wallpapers</span>
+      </div>
+    </div>
+    <div class="mockup-row2">
+      <div class="mockup-card mc-story">
+        <span style="font-size: 1.4rem;">&#128247;</span>
+        <span style="font-size: 0.65rem; opacity: 0.8; letter-spacing: 0.08em; text-transform: uppercase;">Story<br>Templates</span>
+      </div>
+      <div class="mockup-card mc-desktop">
+        <span style="font-size: 1.6rem;">&#128444;&#65039;</span>
+        <span style="font-size: 0.7rem; opacity: 0.8; letter-spacing: 0.06em; text-transform: uppercase;">Desktop Wallpapers</span>
+      </div>
+      <div class="mockup-card mc-bracket">
+        <span style="font-size: 1.4rem;">&#127942;</span>
+        <span style="font-size: 0.65rem; color: #555; letter-spacing: 0.08em; text-transform: uppercase;">Bracket<br>Graphic</span>
+      </div>
+    </div>
+
+    <div class="hero-cta-row">
+      <a href="#packs" class="btn-black">Browse Fan Packs</a>
+      <a href="#how-it-works" class="btn-outline">How it works</a>
+    </div>
+    <p style="font-size: 0.82rem; color: var(--text-lighter);">Instant delivery by email. No account needed. Works on any device.</p>
+  </div>
+</section>
+
+<!-- WHAT'S INCLUDED -->
+<section class="includes-section" id="includes">
+  <div class="container">
+    <div class="section-label">Every pack includes</div>
+    <h2 class="section-title">Premium Graphics. Instant Download.</h2>
+    <p class="section-sub">Each pack is built around your team. High-resolution files that look sharp everywhere.</p>
+    <div class="includes-grid">
+      <div class="include-item">
+        <div class="include-icon">&#128247;</div>
+        <h4>10 HD Wallpapers</h4>
+        <p>Phone wallpapers at 1080x1920. Sharp on every screen.</p>
+      </div>
+      <div class="include-item">
+        <div class="include-icon">&#128172;</div>
+        <h4>5 Instagram Story Templates</h4>
+        <p>Ready-to-post story graphics for match days and results.</p>
+      </div>
+      <div class="include-item">
+        <div class="include-icon">&#128444;&#65039;</div>
+        <h4>3 Desktop Wallpapers</h4>
+        <p>2560x1440 wallpapers for your laptop or monitor setup.</p>
+      </div>
+      <div class="include-item">
+        <div class="include-icon">&#127942;</div>
+        <h4>Custom Bracket Graphic</h4>
+        <p>Your team's group stage draw visualised in a printable format.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PACKS -->
+<section class="packs-section" id="packs">
+  <div class="container">
+    <div class="section-label">Choose your pack</div>
+    <h2 class="section-title">Pick Your Team</h2>
+    <p class="section-sub">Four packs, one for each of the biggest nations in this tournament. Or grab them all.</p>
+    <div class="packs-grid">
+
+      <!-- England -->
+      <div class="pack-card">
+        <div class="pack-banner pb-england">
+          <span class="flag">&#127988;&#917607;&#917602;&#917605;&#917614;&#917607;&#917631;</span>
+          England
+        </div>
+        <div class="pack-body">
+          <div class="pack-name">England Fan Pack</div>
+          <div class="pack-tagline">It's coming home. Maybe.</div>
+          <ul class="pack-items">
+            <li>10 HD phone wallpapers</li>
+            <li>5 Instagram story templates</li>
+            <li>3 desktop wallpapers</li>
+            <li>Custom England bracket graphic</li>
+          </ul>
+          <div class="pack-footer">
+            <span class="pack-price">£4.99</span>
+            <a href="https://buy.stripe.com/PLACEHOLDER_ENGLAND" class="pack-buy">Buy Now</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- USA -->
+      <div class="pack-card">
+        <div class="pack-banner pb-usa">
+          <span class="flag">&#127482;&#127480;</span>
+          USA
+        </div>
+        <div class="pack-body">
+          <div class="pack-name">USA Fan Pack</div>
+          <div class="pack-tagline">Home advantage. Use it.</div>
+          <ul class="pack-items">
+            <li>10 HD phone wallpapers</li>
+            <li>5 Instagram story templates</li>
+            <li>3 desktop wallpapers</li>
+            <li>Custom USA bracket graphic</li>
+          </ul>
+          <div class="pack-footer">
+            <span class="pack-price">£4.99</span>
+            <a href="https://buy.stripe.com/PLACEHOLDER_USA" class="pack-buy">Buy Now</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Brazil -->
+      <div class="pack-card">
+        <div class="pack-banner pb-brazil">
+          <span class="flag">&#127463;&#127479;</span>
+          Brazil
+        </div>
+        <div class="pack-body">
+          <div class="pack-name">Brazil Fan Pack</div>
+          <div class="pack-tagline">Vinicius Jr and a squad built to win.</div>
+          <ul class="pack-items">
+            <li>10 HD phone wallpapers</li>
+            <li>5 Instagram story templates</li>
+            <li>3 desktop wallpapers</li>
+            <li>Custom Brazil bracket graphic</li>
+          </ul>
+          <div class="pack-footer">
+            <span class="pack-price">£4.99</span>
+            <a href="https://buy.stripe.com/PLACEHOLDER_BRAZIL" class="pack-buy">Buy Now</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Ultimate -->
+      <div class="pack-card featured">
+        <div class="pack-banner pb-ultimate">
+          <span style="font-size: 1.5rem; letter-spacing: 0.1em;">ULTIMATE</span>
+          <div style="display: flex; gap: 0.3rem; font-size: 1.5rem;">&#127988;&#917607;&#917602;&#917605;&#917614;&#917607;&#917631;&#127482;&#127480;&#127463;&#127479;</div>
+        </div>
+        <div class="pack-body">
+          <div class="pack-badge">Best Value</div>
+          <div class="pack-name">Ultimate Pack</div>
+          <div class="pack-tagline">All 3 packs. One price. Save 33%.</div>
+          <ul class="pack-items">
+            <li>Everything in all 3 team packs</li>
+            <li>30 HD phone wallpapers total</li>
+            <li>15 Instagram story templates</li>
+            <li>9 desktop wallpapers</li>
+            <li>3 custom bracket graphics</li>
+          </ul>
+          <div class="pack-footer">
+            <div>
+              <span class="pack-price">£9.99</span>
+              <span style="font-size: 0.8rem; color: var(--text-lighter); text-decoration: line-through; margin-left: 0.35rem;">£14.97</span>
+            </div>
+            <a href="https://buy.stripe.com/PLACEHOLDER_ULTIMATE" class="pack-buy">Buy Now</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Build Your Own -->
+      <div class="pack-card" style="grid-column: 1 / -1; max-width: 480px;">
+        <div class="pack-banner pb-custom" style="height: 120px;">
+          <span style="font-size: 1.3rem; letter-spacing: 0.08em;">BUILD YOUR OWN</span>
+          <span style="font-size: 0.75rem; opacity: 0.7; letter-spacing: 0.06em;">Any 2 packs of your choice</span>
+        </div>
+        <div class="pack-body" style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem;">
+          <div>
+            <div class="pack-name">Build Your Own</div>
+            <div class="pack-tagline">Pick any 2 team packs. Mix and match.</div>
+          </div>
+          <div class="pack-footer" style="flex-shrink: 0;">
+            <div style="text-align: right; margin-right: 1rem;">
+              <span class="pack-price">£7.99</span>
+            </div>
+            <a href="https://buy.stripe.com/PLACEHOLDER_CUSTOM" class="pack-buy">Customise</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section class="hiw-section" id="how-it-works">
+  <div class="container">
+    <div style="text-align: center; margin-bottom: 0.5rem;">
+      <div class="section-label">Simple process</div>
+      <h2 class="section-title">Three Steps to Your Pack</h2>
+      <p class="section-sub" style="margin: 0 auto;">No faff. No account creation. Just pick, pay, and open your email.</p>
+    </div>
+    <div class="hiw-steps">
+      <div class="hiw-step">
+        <div class="hiw-num">1</div>
+        <h3>Choose Your Pack</h3>
+        <p>Pick your team pack or go for the Ultimate bundle. You can always grab more later.</p>
+      </div>
+      <div class="hiw-step">
+        <div class="hiw-num">2</div>
+        <h3>Pay Securely</h3>
+        <p>Checkout via Stripe. Card, Apple Pay, Google Pay. Done in under 60 seconds.</p>
+      </div>
+      <div class="hiw-step">
+        <div class="hiw-num">3</div>
+        <h3>Instant Download Link by Email</h3>
+        <p>We send your download link straight to your inbox. Click it, get your files. Simple.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY FANS LOVE IT -->
+<section>
+  <div class="container">
+    <div class="section-label">Why fans love it</div>
+    <h2 class="section-title">Made for Fans, By Fans</h2>
+    <div class="benefits">
+      <div class="benefit">
+        <div class="benefit-icon">&#9889;</div>
+        <h3>Instant Access</h3>
+        <p>No waiting around. Your download link lands in your inbox within seconds of payment. Get posting before the match starts.</p>
+      </div>
+      <div class="benefit">
+        <div class="benefit-icon">&#128247;</div>
+        <h3>Looks Incredible</h3>
+        <p>High-res files designed for modern screens. Looks sharp on an iPhone 15, a 4K monitor, and everywhere in between.</p>
+      </div>
+      <div class="benefit">
+        <div class="benefit-icon">&#127891;</div>
+        <h3>No Design Skills Needed</h3>
+        <p>Everything is ready to use. Download, save to camera roll, post. No Photoshop, no fiddling around, no faff.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testimonials-section">
+  <div class="container">
+    <div class="section-label">What fans say</div>
+    <h2 class="section-title">Real Fans. Real Reactions.</h2>
+    <div class="testimonials-grid">
+
+      <div class="testimonial">
+        <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <p class="testimonial-text">"Got the England pack and had it up on my phone within two minutes. The story templates are actually sick. Posted one before the first game and got loads of replies. Worth every penny."</p>
+        <div class="testimonial-author">
+          <div class="author-avatar" style="background: #CF142B;">JW</div>
+          <div>
+            <div class="author-name">James W.</div>
+            <div class="author-meta">England fan, Manchester</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial">
+        <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <p class="testimonial-text">"Bought the USA pack for my phone and my buddy's too. The wallpapers are clean, not tacky like you find on random sites. Delivery was instant. Already using the desktop one."</p>
+        <div class="testimonial-author">
+          <div class="author-avatar" style="background: #002868;">MC</div>
+          <div>
+            <div class="author-name">Mike C.</div>
+            <div class="author-meta">USMNT fan, Chicago</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial">
+        <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <p class="testimonial-text">"Grabbed the Ultimate Pack and shared the Brazil bracket graphic with our WhatsApp group. Everyone wanted to know where I got it. Honestly the best £9.99 I've spent this month."</p>
+        <div class="testimonial-author">
+          <div class="author-avatar" style="background: #009C3B;">RS</div>
+          <div>
+            <div class="author-name">Rachel S.</div>
+            <div class="author-meta">Brazil fan, London</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq-section">
+  <div class="container">
+    <div style="text-align: center; margin-bottom: 0.5rem;">
+      <div class="section-label">Got questions?</div>
+      <h2 class="section-title">Frequently Asked Questions</h2>
+    </div>
+    <div class="faq-list">
+
+      <div class="faq-item">
+        <button class="faq-question" onclick="toggleFaq(this)">
+          What format are the files in?
+          <em class="faq-icon">+</em>
+        </button>
+        <div class="faq-answer">
+          All files are delivered as high-resolution JPG and PNG images. Phone wallpapers are 1080x1920px, desktop wallpapers are 2560x1440px, and story templates are 1080x1920px. Ready to use straight out of the folder.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question" onclick="toggleFaq(this)">
+          How do I receive my files after purchase?
+          <em class="faq-icon">+</em>
+        </button>
+        <div class="faq-answer">
+          As soon as your payment goes through, we send a download link to your email address. The link takes you to a Google Drive folder with all your files ready to download. Check your spam folder if it doesn't arrive within 5 minutes.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question" onclick="toggleFaq(this)">
+          Can I use the graphics on my social media accounts?
+          <em class="faq-icon">+</em>
+        </button>
+        <div class="faq-answer">
+          Yes, absolutely. All packs come with a personal use licence. Post on Instagram, Twitter, TikTok, WhatsApp, wherever. Just don't resell the files or pass them off as your own design work.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question" onclick="toggleFaq(this)">
+          Is my payment secure?
+          <em class="faq-icon">+</em>
+        </button>
+        <div class="faq-answer">
+          All payments are processed by Stripe, one of the world's most trusted payment platforms. We never see your card details. You can pay by card, Apple Pay, or Google Pay.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question" onclick="toggleFaq(this)">
+          What if I want a team pack that isn't listed?
+          <em class="faq-icon">+</em>
+        </button>
+        <div class="faq-answer">
+          We're launching with England, USA, and Brazil to start. More team packs are being added throughout the tournament. Get in touch via the contact page and let us know which team you want and we'll prioritise it.
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-logo">Fan<span class="logo-dot">P</span>acks</div>
+  <p style="font-size: 0.85rem; color: var(--text-lighter); margin-bottom: 0.75rem;">World Cup 2026 digital fan graphics. Show your team.</p>
+  <div class="footer-links">
+    <a href="#">Terms of Service</a>
+    <a href="#">Privacy Policy</a>
+    <a href="#">Refund Policy</a>
+    <a href="#">Contact</a>
+  </div>
+  <p class="footer-legal">
+    &copy; 2026 FanPacks. All rights reserved. Not affiliated with FIFA or any national football association.<br>
+    Digital goods are non-refundable once the download link has been accessed.
+  </p>
+</footer>
+
+<script>
+  function toggleFaq(btn) {
+    const item = btn.parentElement;
+    const isOpen = item.classList.contains('open');
+    document.querySelectorAll('.faq-item').forEach(el => el.classList.remove('open'));
+    if (!isOpen) item.classList.add('open');
+  }
+</script>
+
+</body>
+</html>
